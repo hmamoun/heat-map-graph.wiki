@@ -1,5 +1,3 @@
-# Heat Map Graph Plugin
-
 ## Overview
 
 **Heat Map Graph** is a WordPress plugin that allows administrators to create and display interactive heat maps using custom SQL queries on WordPress database tables. The plugin provides a simple UI to configure SQL queries, map fields, and select color ranges, making it easy to visualize data trends using heat maps.
